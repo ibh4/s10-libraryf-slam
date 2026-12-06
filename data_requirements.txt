@@ -1,0 +1,24 @@
+M20 LibraryF 数据规格（来自官方仓库 doc/validation.md）
+===========================================================
+期望绝对路径：
+  /root/work/deep_s10_bounty/data/m20_lidar_data/libraryf/libraryf_0.db3
+
+格式：
+  ROS 2 rosbag2 SQLite (.db3)，与 Ubuntu 22.04 / ROS 2 Humble 匹配
+
+预设：
+  config/m20_pro.yaml（实验使用 m20_pro_headless.yaml，仅把 with_ui 改为 false）
+
+话题：
+  /LIDAR/POINTS  sensor_msgs/msg/PointCloud2
+  /IMU           sensor_msgs/msg/Imu
+
+官方记录（用于核对，不作为本机结果）：
+  时长            1109.77 s
+  LiDAR 消息数    11098
+  IMU 消息数      213167
+  离线建图点数    1762406
+  离线匹配        5222 / 5222 accepted/attempted
+
+放置后需要补充记录：
+  SHA256、字节数、ros2 bag info 输出、实际 topic 列表

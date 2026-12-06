@@ -1,0 +1,1341 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- libpng Found and Enabled
+-- libjpeg Found and Enabled
+-- libtiff Found and Enabled
+-- liblz4 Found and Enabled
+-- libzstd Found and Enabled
+-- Found Eigen: '/usr/include/eigen3'
+-- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL EGL 
+-- Found epoxy: /usr/lib/x86_64-linux-gnu/libepoxy.so (found version "1.5.10") 
+-- libdc1394 Found and Enabled
+-- V4L Found and Enabled
+-- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+-- OpenNI Found and Enabled
+-- OpenNI2 Found and Enabled
+-- Checking for module 'wayland-egl'
+--   Found wayland-egl, version 18.1.0
+-- Checking for module 'wayland-cursor'
+--   Found wayland-cursor, version 1.20.0
+-- Checking for module 'xkbcommon'
+--   Found xkbcommon, version 1.4.0
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/build-pangolin
+[  3%] Building CXX object CMakeFiles/pango_python.dir/components/pango_core/src/dummy.cpp.o
+[  3%] Building CXX object CMakeFiles/tinyobj.dir/components/tinyobj/src/tinyobj.cpp.o
+[  3%] Building CXX object CMakeFiles/pango_core.dir/components/pango_core/src/file_extension.cpp.o
+[  3%] Building CXX object CMakeFiles/pango_core.dir/components/pango_core/src/file_utils.cpp.o
+[  4%] Linking CXX shared library libpango_python.so
+[  4%] Built target pango_python
+[  5%] Building CXX object CMakeFiles/pango_core.dir/components/pango_core/src/sigstate.cpp.o
+[  6%] Building CXX object CMakeFiles/pango_core.dir/components/pango_core/src/threadedfilebuf.cpp.o
+[  7%] Building CXX object CMakeFiles/pango_core.dir/components/pango_core/src/avx_math.cpp.o
+[  7%] Building CXX object CMakeFiles/pango_core.dir/components/pango_core/src/uri.cpp.o
+[  8%] Building CXX object CMakeFiles/pango_core.dir/components/pango_core/src/param_set.cpp.o
+[  9%] Building CXX object CMakeFiles/pango_core.dir/components/pango_core/src/factory/factory_registry.cpp.o
+[ 10%] Building CXX object CMakeFiles/pango_core.dir/components/pango_core/src/factory/factory_help.cpp.o
+[ 11%] Building CXX object CMakeFiles/pango_core.dir/components/pango_core/src/posix/condition_variable.cpp.o
+[ 11%] Building CXX object CMakeFiles/pango_core.dir/components/pango_core/src/posix/semaphore.cpp.o
+[ 12%] Building CXX object CMakeFiles/pango_core.dir/components/pango_core/src/posix/shared_memory_buffer.cpp.o
+[ 13%] Linking CXX shared library libtinyobj.so
+[ 13%] Built target tinyobj
+[ 14%] Linking CXX shared library libpango_core.so
+[ 14%] Built target pango_core
+[ 18%] Building CXX object CMakeFiles/pango_vars.dir/components/pango_vars/src/varstate.cpp.o
+[ 18%] Building CXX object CMakeFiles/pango_packetstream.dir/components/pango_packetstream/src/packet.cpp.o
+[ 18%] Building CXX object CMakeFiles/pango_image.dir/components/pango_image/src/pixel_format.cpp.o
+[ 18%] Building CXX object CMakeFiles/pango_vars.dir/components/pango_vars/src/vars.cpp.o
+[ 19%] Building CXX object CMakeFiles/pango_image.dir/components/pango_image/src/image_io.cpp.o
+[ 20%] Building CXX object CMakeFiles/pango_image.dir/components/pango_image/src/image_io_exr.cpp.o
+[ 21%] Building CXX object CMakeFiles/pango_packetstream.dir/components/pango_packetstream/src/packetstream.cpp.o
+[ 22%] Building CXX object CMakeFiles/pango_image.dir/components/pango_image/src/image_io_jpg.cpp.o
+[ 22%] Building CXX object CMakeFiles/pango_packetstream.dir/components/pango_packetstream/src/packetstream_reader.cpp.o
+[ 22%] Building CXX object CMakeFiles/pango_image.dir/components/pango_image/src/image_io_lz4.cpp.o
+[ 22%] Linking CXX shared library libpango_vars.so
+[ 22%] Built target pango_vars
+[ 23%] Building CXX object CMakeFiles/pango_image.dir/components/pango_image/src/image_io_packed12bit.cpp.o
+[ 24%] Building CXX object CMakeFiles/pango_image.dir/components/pango_image/src/image_io_pango.cpp.o
+[ 25%] Building CXX object CMakeFiles/pango_image.dir/components/pango_image/src/image_io_png.cpp.o
+[ 26%] Building CXX object CMakeFiles/pango_image.dir/components/pango_image/src/image_io_ppm.cpp.o
+[ 26%] Building CXX object CMakeFiles/pango_image.dir/components/pango_image/src/image_io_raw.cpp.o
+[ 27%] Building CXX object CMakeFiles/pango_packetstream.dir/components/pango_packetstream/src/packetstream_writer.cpp.o
+[ 28%] Building CXX object CMakeFiles/pango_image.dir/components/pango_image/src/image_io_tga.cpp.o
+[ 29%] Building CXX object CMakeFiles/pango_image.dir/components/pango_image/src/image_io_bmp.cpp.o
+[ 30%] Building CXX object CMakeFiles/pango_image.dir/components/pango_image/src/image_io_zstd.cpp.o
+[ 31%] Building CXX object CMakeFiles/pango_image.dir/components/pango_image/src/image_io_libraw.cpp.o
+[ 32%] Building CXX object CMakeFiles/pango_image.dir/components/pango_image/src/image_io_tiff.cpp.o
+[ 33%] Building CXX object CMakeFiles/pango_packetstream.dir/components/pango_packetstream/src/playback_session.cpp.o
+[ 33%] Linking CXX shared library libpango_image.so
+[ 33%] Built target pango_image
+[ 35%] Embedding /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/thirdparty/Pangolin-0.9.3/components/pango_opengl/shaders/colormaps.glsl.h;/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/thirdparty/Pangolin-0.9.3/components/pango_opengl/shaders/font.glsl.h;/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/thirdparty/Pangolin-0.9.3/components/pango_opengl/shaders/main_experiments.glsl;/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/thirdparty/Pangolin-0.9.3/components/pango_opengl/shaders/main_text.glsl;/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/thirdparty/Pangolin-0.9.3/components/pango_opengl/shaders/main_widgets.glsl;/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/thirdparty/Pangolin-0.9.3/components/pango_opengl/shaders/matcap.glsl.h;/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/thirdparty/Pangolin-0.9.3/components/pango_opengl/shaders/noise.glsl.h;/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/thirdparty/Pangolin-0.9.3/components/pango_opengl/shaders/sdf.glsl.h;/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/thirdparty/Pangolin-0.9.3/components/pango_opengl/shaders/utils.glsl.h into shaders.cpp
+[ 35%] Embedding /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/thirdparty/Pangolin-0.9.3/components/pango_opengl/src/fonts/AnonymousPro.ttf into fonts.cpp
+[ 36%] Building CXX object CMakeFiles/pango_geometry.dir/components/pango_geometry/src/geometry.cpp.o
+[ 37%] Building CXX object CMakeFiles/pango_geometry.dir/components/pango_geometry/src/geometry_obj.cpp.o
+[ 38%] Building CXX object CMakeFiles/pango_opengl.dir/components/pango_opengl/src/glchar.cpp.o
+[ 39%] Building CXX object CMakeFiles/pango_opengl.dir/components/pango_opengl/src/gldraw.cpp.o
+[ 40%] Linking CXX shared library libpango_packetstream.so
+[ 40%] Built target pango_packetstream
+[ 41%] Creating /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/build-pangolin/include/pangolin/factory/RegisterFactoriesVideoOutputInterface.h factory registry header
+[ 42%] Creating /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/build-pangolin/include/pangolin/factory/RegisterFactoriesVideoInterface.h factory registry header
+[ 43%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/stream_encoder_factory.cpp.o
+[ 44%] Building CXX object CMakeFiles/pango_geometry.dir/components/pango_geometry/src/geometry_ply.cpp.o
+[ 44%] Building CXX object CMakeFiles/pango_opengl.dir/components/pango_opengl/src/glfont.cpp.o
+[ 45%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/video_input.cpp.o
+[ 45%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/video_output.cpp.o
+[ 46%] Linking CXX shared library libpango_geometry.so
+[ 47%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/video.cpp.o
+[ 47%] Built target pango_geometry
+[ 48%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/video_help.cpp.o
+[ 49%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/test.cpp.o
+[ 50%] Building CXX object CMakeFiles/pango_opengl.dir/components/pango_opengl/src/gltext.cpp.o
+[ 51%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/images.cpp.o
+[ 51%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/images_out.cpp.o
+[ 52%] Building CXX object CMakeFiles/pango_opengl.dir/components/pango_opengl/src/glpangoglu.cpp.o
+[ 53%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/split.cpp.o
+[ 54%] Building CXX object CMakeFiles/pango_opengl.dir/components/pango_opengl/src/gltexturecache.cpp.o
+[ 55%] Building CXX object CMakeFiles/pango_opengl.dir/components/pango_opengl/src/viewport.cpp.o
+[ 56%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/truncate.cpp.o
+[ 57%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/pango.cpp.o
+[ 58%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/pango_video_output.cpp.o
+[ 58%] Building CXX object CMakeFiles/pango_opengl.dir/components/pango_opengl/src/opengl_render_state.cpp.o
+[ 59%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/debayer.cpp.o
+[ 60%] Building CXX object CMakeFiles/pango_opengl.dir/fonts.cpp.o
+[ 61%] Building CXX object CMakeFiles/pango_opengl.dir/shaders.cpp.o
+[ 62%] Linking CXX shared library libpango_opengl.so
+[ 62%] Built target pango_opengl
+[ 63%] Generating xdg-shell-client-protocol.h
+[ 64%] Creating /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/build-pangolin/include/pangolin/factory/RegisterFactoriesWindowInterface.h factory registry header
+[ 64%] Generating xdg-shell-protocol.c
+[ 65%] Building CXX object CMakeFiles/pango_windowing.dir/components/pango_windowing/src/display_x11.cpp.o
+[ 66%] Building CXX object CMakeFiles/pango_windowing.dir/components/pango_windowing/src/display_wayland.cpp.o
+[ 66%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/shift.cpp.o
+[ 66%] Building C object CMakeFiles/pango_windowing.dir/xdg-shell-protocol.c.o
+[ 67%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/transform.cpp.o
+[ 68%] Building CXX object CMakeFiles/pango_windowing.dir/components/pango_windowing/src/display_headless.cpp.o
+[ 69%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/unpack.cpp.o
+[ 70%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/pack.cpp.o
+[ 71%] Building CXX object CMakeFiles/pango_windowing.dir/components/pango_windowing/src/window.cpp.o
+[ 72%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/join.cpp.o
+[ 73%] Building CXX object CMakeFiles/pango_glgeometry.dir/components/pango_glgeometry/src/glgeometry.cpp.o
+[ 73%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/merge.cpp.o
+[ 74%] Linking CXX shared library libpango_windowing.so
+[ 74%] Built target pango_windowing
+[ 74%] Building CXX object CMakeFiles/pango_scene.dir/components/pango_scene/src/renderable.cpp.o
+[ 74%] Linking CXX shared library libpango_glgeometry.so
+[ 75%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/json.cpp.o
+[ 75%] Built target pango_glgeometry
+[ 76%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/thread.cpp.o
+[ 77%] Linking CXX shared library libpango_scene.so
+[ 77%] Built target pango_scene
+[ 78%] Building CXX object CMakeFiles/pango_display.dir/components/pango_display/src/display.cpp.o
+[ 79%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/mjpeg.cpp.o
+[ 80%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/shared_memory.cpp.o
+[ 80%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/firewire.cpp.o
+[ 81%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/deinterlace.cpp.o
+[ 82%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/v4l.cpp.o
+[ 83%] Building CXX object CMakeFiles/pango_display.dir/components/pango_display/src/process.cpp.o
+[ 84%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/openni.cpp.o
+[ 85%] Building CXX object CMakeFiles/pango_video.dir/components/pango_video/src/drivers/openni2.cpp.o
+[ 85%] Building CXX object CMakeFiles/pango_display.dir/components/pango_display/src/pangolin_gl.cpp.o
+[ 86%] Building CXX object CMakeFiles/pango_display.dir/components/pango_display/src/handler.cpp.o
+[ 87%] Building CXX object CMakeFiles/pango_display.dir/components/pango_display/src/handler_image.cpp.o
+[ 88%] Building CXX object CMakeFiles/pango_display.dir/components/pango_display/src/handler_glbuffer.cpp.o
+[ 89%] Linking CXX shared library libpango_video.so
+[ 89%] Built target pango_video
+[ 90%] Building CXX object CMakeFiles/pango_display.dir/components/pango_display/src/view.cpp.o
+[ 90%] Building CXX object CMakeFiles/pango_display.dir/components/pango_display/src/widgets.cpp.o
+[ 91%] Building CXX object CMakeFiles/pango_display.dir/components/pango_display/src/image_view.cpp.o
+[ 92%] Building CXX object CMakeFiles/pango_display.dir/components/pango_display/src/ConsoleView.cpp.o
+[ 93%] Building CXX object CMakeFiles/pango_display.dir/components/pango_display/src/default_font.cpp.o
+[ 94%] Building CXX object CMakeFiles/pango_display.dir/fonts.cpp.o
+[ 94%] Linking CXX shared library libpango_display.so
+[ 95%] Built target pango_display
+[ 98%] Building CXX object CMakeFiles/pango_tools.dir/components/pango_tools/src/video_viewer.cpp.o
+[ 98%] Building CXX object CMakeFiles/pango_plot.dir/components/pango_plot/src/loaders/csv_table_loader.cpp.o
+[ 98%] Building CXX object CMakeFiles/pango_plot.dir/components/pango_plot/src/plotter.cpp.o
+[ 98%] Building CXX object CMakeFiles/pango_plot.dir/components/pango_plot/src/datalog.cpp.o
+[ 99%] Linking CXX shared library libpango_plot.so
+[ 99%] Built target pango_plot
+[100%] Linking CXX shared library libpango_tools.so
+[100%] Built target pango_tools
+-- Install configuration: "Release"
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/dynalo
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/dynalo/symbol_helper.hpp
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/dynalo/detail
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/dynalo/detail/windows
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/dynalo/detail/windows/dynalo.hpp
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/dynalo/detail/linux
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/dynalo/detail/linux/dynalo.hpp
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/dynalo/detail/macos
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/dynalo/detail/macos/dynalo.hpp
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/dynalo/detail/config.hpp
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/dynalo/dynalo.hpp
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/NaturalSort
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/NaturalSort/natural_sort.hpp
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/NaturalSort/LICENSE.md
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/NaturalSort/README.md
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/sigslot
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/sigslot/LICENCE
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/sigslot/signal.hpp
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/sigslot/README.md
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/compat
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/compat/glutbitmap.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/compat/type_traits.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/platform.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/pangolin.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/threadedfilebuf.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/variadic_all.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/memstreambuf.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/transform.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/simple_math.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/picojson.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/compontent_cast.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/parse.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/is_streamable.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/avx_math.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/range.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/sigstate.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/param_set.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/signal_slot.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/format_string.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/argagg.hpp
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/file_utils.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/log.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/posix
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/posix/condition_variable.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/posix/shared_memory_buffer.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/posix/semaphore.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/timer.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/xml
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/xml/license.txt
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/xml/rapidxml_iterators.hpp
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/xml/rapidxml_print.hpp
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/xml/rapidxml_utils.hpp
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/xml/rapidxml.hpp
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/fix_size_buffer_queue.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/uri.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/assert.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/params.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/true_false_toggle.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/type_convert.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/file_extension.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/utils/bitmask.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/factory
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/factory/factory.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/factory/factory_registry.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/factory/factory_help.h
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/handler
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/handler/handler_image.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/handler/handler_glbuffer.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/handler/handler.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/console
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/console/ConsoleView.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/console/InterpreterInterface.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/display
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/display/view.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/display/user_app.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/display/display.hpp
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/display/default_font.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/display/process.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/display/image_view.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/display/attach.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/display/display.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/display/widgets.h
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/geometry
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/geometry/geometry.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/geometry/geometry_obj.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/geometry/geometry_ply.h
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/geometry
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/geometry/glgeometry.h
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/image
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/image/shared_image.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/image/memcpy.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/image/managed_image.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/image/image_convert.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/image/image_io.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/image/image_utils.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/image/pixel_format.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/image/copy.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/image/image.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/image/typed_image.h
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/glstate.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/gldraw.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/gltexturecache.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/cg.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/glsl.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/compat
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/compat/gl_es_compat.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/compat/gl2engine.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/viewport.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/glfont.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/glchar.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/colour.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/glsl_utilities.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/gl.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/glsl.hpp
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/glformattraits.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/glinclude.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/glpixformat.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/glvbo.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/glpangoglu.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/glcuda.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/opengl_render_state.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/glplatform.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/gltext.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/gl/gl.hpp
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/log
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/log/playback_session.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/log/packetstream_writer.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/log/packetstream_reader.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/log/sync_time.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/log/packet.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/log/packetstream.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/log/packetstream_source.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/log/packetstream_tags.h
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/plot
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/plot/loaders
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/plot/loaders/csv_table_loader.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/plot/loaders/table_loader.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/plot/plotter.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/plot/datalog.h
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/scene
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/scene/axis.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/scene/interactive_index.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/scene/renderable.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/scene/interactive.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/scene/scenehandler.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/scene/tree.h
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/tools
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/tools/video_viewer.h
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/var
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/var/var.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/var/varstate.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/var/varvalue.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/var/varwrapper.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/var/varvaluet.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/var/varextra.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/var/varvaluegeneric.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/var/varinit.h
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/video_input.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/video_help.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/video.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/video_output.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/video_exception.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/video_record_repeat.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/stream_info.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/video_interface.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/stream_encoder_factory.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/iostream_operators.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/debayer.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/truncate.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/realsense.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/images.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/ffmpeg_output.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/shared_memory.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/pango_video_output.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/images_out.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/openni2.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/split.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/transform.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/depthsense.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/openni_common.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/shift.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/pleora.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/merge.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/v4l.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/realsense2.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/pack.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/uvc_mediafoundation.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/openni.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/ffmpeg_common.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/ffmpeg_convert.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/firewire.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/teli.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/unpack.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/join.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/uvc.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/thread.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/mjpeg.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/test.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/deinterlace.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/gamma.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/pango.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/drivers/ffmpeg.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/video/video_output_interface.h
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/factory
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/factory/RegisterFactoriesWindowInterface.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/factory/RegisterFactoriesVideoOutputInterface.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/factory/RegisterFactoriesVideoInterface.h
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/windowing
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/windowing/PangolinNSApplication.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/windowing/window.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/windowing/handler_enums.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/windowing/OsxWindow.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/windowing/handler_bitsets.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/windowing/WinWindow.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/windowing/display_android.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/windowing/PangolinNSGLView.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/windowing/X11Window.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/windowing/EmscriptenWindow.h
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/factory
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/factory/RegisterFactoriesWindowInterface.h
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/factory/RegisterFactoriesVideoOutputInterface.h
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/pangolin/factory/RegisterFactoriesVideoInterface.h
+-- Up-to-date: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/tinyobj
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/include/tinyobj/tiny_obj_loader.h
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_core.so.0.9.3
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_core.so.0
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_core.so
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_display.so.0.9.3
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_display.so.0
+-- Set runtime path of "/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_display.so.0.9.3" to ""
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_display.so
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_geometry.so.0.9.3
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_geometry.so.0
+-- Set runtime path of "/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_geometry.so.0.9.3" to ""
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_geometry.so
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_glgeometry.so.0.9.3
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_glgeometry.so.0
+-- Set runtime path of "/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_glgeometry.so.0.9.3" to ""
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_glgeometry.so
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_image.so.0.9.3
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_image.so.0
+-- Set runtime path of "/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_image.so.0.9.3" to ""
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_image.so
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_opengl.so.0.9.3
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_opengl.so.0
+-- Set runtime path of "/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_opengl.so.0.9.3" to ""
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_opengl.so
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_packetstream.so.0.9.3
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_packetstream.so.0
+-- Set runtime path of "/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_packetstream.so.0.9.3" to ""
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_packetstream.so
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_plot.so.0.9.3
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_plot.so.0
+-- Set runtime path of "/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_plot.so.0.9.3" to ""
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_plot.so
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_python.so
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_scene.so.0.9.3
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_scene.so.0
+-- Set runtime path of "/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_scene.so.0.9.3" to ""
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_scene.so
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_tools.so.0.9.3
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_tools.so.0
+-- Set runtime path of "/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_tools.so.0.9.3" to ""
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_tools.so
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_vars.so.0.9.3
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_vars.so.0
+-- Set runtime path of "/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_vars.so.0.9.3" to ""
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_vars.so
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_video.so.0.9.3
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_video.so.0
+-- Set runtime path of "/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_video.so.0.9.3" to ""
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_video.so
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_windowing.so.0.9.3
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_windowing.so.0
+-- Set runtime path of "/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_windowing.so.0.9.3" to ""
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libpango_windowing.so
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libtinyobj.so.0.9.3
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libtinyobj.so.0
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/libtinyobj.so
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/cmake/Pangolin/PangolinConfig.cmake
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/cmake/Pangolin/PangolinConfigVersion.cmake
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/cmake/Pangolin/PangolinTargets.cmake
+-- Installing: /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/.deps/lib/cmake/Pangolin/PangolinTargets-release.cmake
+Starting >>> lightning
+--- stderr: lightning
+** WARNING ** io features related to pcap will be disabled
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h: In member function ‘virtual int lightning::miao::Graph::Optimize(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h:80:30: warning: unused parameter ‘interations’ [-Wunused-parameter]
+   80 |     virtual int Optimize(int interations) { return 0; }
+      |                          ~~~~^~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.h:8,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h: In constructor ‘lightning::miao::OptimizerConfig::OptimizerConfig(lightning::miao::AlgorithmType, lightning::miao::LinearSolverType, bool)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:44:10: warning: ‘lightning::miao::OptimizerConfig::is_dense_’ will be initialized after [-Wreorder]
+   44 |     bool is_dense_ = true;
+      |          ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:39:22: warning:   ‘lightning::miao::LinearSolverType lightning::miao::OptimizerConfig::linear_solver_type_’ [-Wreorder]
+   39 |     LinearSolverType linear_solver_type_ = LinearSolverType::LINEAR_SOLVER_SPARSE_EIGEN;
+      |                      ^~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:31:14: warning:   when initialized here [-Wreorder]
+   31 |     explicit OptimizerConfig(AlgorithmType algo_type,
+      |              ^~~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.h:9,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h: In member function ‘virtual int lightning::miao::Graph::Optimize(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h:80:30: warning: unused parameter ‘interations’ [-Wunused-parameter]
+   80 |     virtual int Optimize(int interations) { return 0; }
+      |                          ~~~~^~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.cc: In member function ‘virtual bool lightning::miao::Optimizer::AddVertex(std::shared_ptr<lightning::miao::Vertex>)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.cc:293:62: warning: comparison of integer expressions of different signedness: ‘std::unordered_map<int, std::shared_ptr<lightning::miao::Vertex> >::size_type’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+  293 |         if (config_.max_vertex_size_ > 0 && vertices_.size() == config_.max_vertex_size_) {
+      |                                             ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.h:8,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/opti_algo/optimization_algorithm.cc:6:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h: In constructor ‘lightning::miao::OptimizerConfig::OptimizerConfig(lightning::miao::AlgorithmType, lightning::miao::LinearSolverType, bool)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:44:10: warning: ‘lightning::miao::OptimizerConfig::is_dense_’ will be initialized after [-Wreorder]
+   44 |     bool is_dense_ = true;
+      |          ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:39:22: warning:   ‘lightning::miao::LinearSolverType lightning::miao::OptimizerConfig::linear_solver_type_’ [-Wreorder]
+   39 |     LinearSolverType linear_solver_type_ = LinearSolverType::LINEAR_SOLVER_SPARSE_EIGEN;
+      |                      ^~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:31:14: warning:   when initialized here [-Wreorder]
+   31 |     explicit OptimizerConfig(AlgorithmType algo_type,
+      |              ^~~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.h:9,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/opti_algo/optimization_algorithm.cc:6:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h: In member function ‘virtual int lightning::miao::Graph::Optimize(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h:80:30: warning: unused parameter ‘interations’ [-Wunused-parameter]
+   80 |     virtual int Optimize(int interations) { return 0; }
+      |                          ~~~~^~~~~~~~~~~
+/usr/lib/python3/dist-packages/setuptools/dist.py:507: UserWarning: The version specified ('') is an invalid version, this may not work as expected with newer versions of setuptools, pip, and PyPI. Please see PEP 440 for more details.
+  warnings.warn(
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.h:8,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/opti_algo/opti_algo_gauss_newton.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h: In constructor ‘lightning::miao::OptimizerConfig::OptimizerConfig(lightning::miao::AlgorithmType, lightning::miao::LinearSolverType, bool)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:44:10: warning: ‘lightning::miao::OptimizerConfig::is_dense_’ will be initialized after [-Wreorder]
+   44 |     bool is_dense_ = true;
+      |          ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:39:22: warning:   ‘lightning::miao::LinearSolverType lightning::miao::OptimizerConfig::linear_solver_type_’ [-Wreorder]
+   39 |     LinearSolverType linear_solver_type_ = LinearSolverType::LINEAR_SOLVER_SPARSE_EIGEN;
+      |                      ^~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:31:14: warning:   when initialized here [-Wreorder]
+   31 |     explicit OptimizerConfig(AlgorithmType algo_type,
+      |              ^~~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.h:9,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/opti_algo/opti_algo_gauss_newton.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h: In member function ‘virtual int lightning::miao::Graph::Optimize(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h:80:30: warning: unused parameter ‘interations’ [-Wunused-parameter]
+   80 |     virtual int Optimize(int interations) { return 0; }
+      |                          ~~~~^~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.h:8,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/opti_algo/opti_algo_lm.cc:7:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h: In constructor ‘lightning::miao::OptimizerConfig::OptimizerConfig(lightning::miao::AlgorithmType, lightning::miao::LinearSolverType, bool)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:44:10: warning: ‘lightning::miao::OptimizerConfig::is_dense_’ will be initialized after [-Wreorder]
+   44 |     bool is_dense_ = true;
+      |          ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:39:22: warning:   ‘lightning::miao::LinearSolverType lightning::miao::OptimizerConfig::linear_solver_type_’ [-Wreorder]
+   39 |     LinearSolverType linear_solver_type_ = LinearSolverType::LINEAR_SOLVER_SPARSE_EIGEN;
+      |                      ^~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:31:14: warning:   when initialized here [-Wreorder]
+   31 |     explicit OptimizerConfig(AlgorithmType algo_type,
+      |              ^~~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.h:9,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/opti_algo/opti_algo_lm.cc:7:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h: In member function ‘virtual int lightning::miao::Graph::Optimize(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h:80:30: warning: unused parameter ‘interations’ [-Wunused-parameter]
+   80 |     virtual int Optimize(int interations) { return 0; }
+      |                          ~~~~^~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/solver/solver.h:9,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/solver/solver.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h: In member function ‘virtual int lightning::miao::Graph::Optimize(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h:80:30: warning: unused parameter ‘interations’ [-Wunused-parameter]
+   80 |     virtual int Optimize(int interations) { return 0; }
+      |                          ~~~~^~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.h:8,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/opti_algo/opti_algo_dogleg.cc:6:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h: In constructor ‘lightning::miao::OptimizerConfig::OptimizerConfig(lightning::miao::AlgorithmType, lightning::miao::LinearSolverType, bool)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:44:10: warning: ‘lightning::miao::OptimizerConfig::is_dense_’ will be initialized after [-Wreorder]
+   44 |     bool is_dense_ = true;
+      |          ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:39:22: warning:   ‘lightning::miao::LinearSolverType lightning::miao::OptimizerConfig::linear_solver_type_’ [-Wreorder]
+   39 |     LinearSolverType linear_solver_type_ = LinearSolverType::LINEAR_SOLVER_SPARSE_EIGEN;
+      |                      ^~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:31:14: warning:   when initialized here [-Wreorder]
+   31 |     explicit OptimizerConfig(AlgorithmType algo_type,
+      |              ^~~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.h:9,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/opti_algo/opti_algo_dogleg.cc:6:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h: In member function ‘virtual int lightning::miao::Graph::Optimize(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h:80:30: warning: unused parameter ‘interations’ [-Wunused-parameter]
+   80 |     virtual int Optimize(int interations) { return 0; }
+      |                          ~~~~^~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/io/file_io.cc: In function ‘bool lightning::RemoveIfExist(const string&)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/io/file_io.cc:17:15: warning: ignoring return value of ‘int system(const char*)’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   17 |         system(("rm -f " + path).c_str());
+      |         ~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h: In function ‘void lightning::debug::SigHandle(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h:27:27: warning: unused parameter ‘sig’ [-Wunused-parameter]
+   27 | inline void SigHandle(int sig) {
+      |                       ~~~~^~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lightning_math.hpp:21,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/params.cc:6:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h: In function ‘void lightning::debug::SigHandle(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h:27:27: warning: unused parameter ‘sig’ [-Wunused-parameter]
+   27 | inline void SigHandle(int sig) {
+      |                       ~~~~^~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lightning_math.hpp:21,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lightning_math.cc:1:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h: In function ‘void lightning::debug::SigHandle(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h:27:27: warning: unused parameter ‘sig’ [-Wunused-parameter]
+   27 | inline void SigHandle(int sig) {
+      |                       ~~~~^~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/pointcloud_preprocess.cc: In member function ‘void lightning::PointCloudPreprocess::Process(const SharedPtr&, pcl::PointCloud<PointXYZIT>::Ptr&)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/pointcloud_preprocess.cc:43:24: warning: comparison of integer expressions of different signedness: ‘uint’ {aka ‘unsigned int’} and ‘int’ [-Wsign-compare]
+   43 |     for (uint i = 0; i < plsize - 1; ++i) {
+      |                      ~~^~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/pointcloud_preprocess.cc: In lambda function:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/pointcloud_preprocess.cc:61:75: warning: suggest parentheses around ‘&&’ within ‘||’ [-Wparentheses]
+   61 |                     (abs(cloud_full_[i].z - cloud_full_[i - 1].z) > 1e-7) &&
+      |                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~
+   62 |                         (cloud_full_[i].x * cloud_full_[i].x + cloud_full_[i].y * cloud_full_[i].y +
+      |                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   63 |                              cloud_full_[i].z * cloud_full_[i].z >
+      |                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~         
+   64 |                          (blind_ * blind_))) {
+      |                          ~~~~~~~~~~~~~~~~~~                                
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/pointcloud_preprocess.cc: In member function ‘void lightning::PointCloudPreprocess::Process(const SharedPtr&, pcl::PointCloud<PointXYZIT>::Ptr&)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/pointcloud_preprocess.cc:71:24: warning: comparison of integer expressions of different signedness: ‘uint’ {aka ‘unsigned int’} and ‘int’ [-Wsign-compare]
+   71 |     for (uint i = 1; i < plsize; i++) {
+      |                      ~~^~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/pointcloud_preprocess.cc: In member function ‘void lightning::PointCloudPreprocess::RoboSenseHandler(const SharedPtr&)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/pointcloud_preprocess.cc:94:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<PointXYZIT, Eigen::aligned_allocator<PointXYZIT> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+   94 |     for (int i = 0; i < pl_orig.points.size(); i++) {
+      |                     ~~^~~~~~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/pointcloud_preprocess.cc: In member function ‘void lightning::PointCloudPreprocess::VelodyneHandler(const SharedPtr&)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/pointcloud_preprocess.cc:144:16: warning: variable ‘yaw_end’ set but not used [-Wunused-but-set-variable]
+  144 |         double yaw_end = yaw_first;
+      |                ^~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/g2p5/g2p5_map.cc: In member function ‘void lightning::g2p5::G2P5Map::SetMissPoint(const float&, const float&, const float&, const float&, float, float)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/g2p5/g2p5_map.cc:215:23: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<Eigen::Matrix<int, 2, 1> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  215 |     for (int i = 0; i < updated_pts.size(); ++i) {
+      |                     ~~^~~~~~~~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/laser_mapping.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h: In function ‘void lightning::debug::SigHandle(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h:27:27: warning: unused parameter ‘sig’ [-Wunused-parameter]
+   27 | inline void SigHandle(int sig) {
+      |                       ~~~~^~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/laser_mapping.h:11,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/laser_mapping.cc:7:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h: In constructor ‘lightning::Keyframe::Keyframe(long unsigned int, lightning::CloudPtr, lightning::NavState)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:74:14: warning: ‘lightning::Keyframe::state_’ will be initialized after [-Wreorder]
+   74 |     NavState state_;  // 卡尔曼滤波器状态
+      |              ^~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:71:9: warning:   ‘lightning::SE3 lightning::Keyframe::pose_lio_’ [-Wreorder]
+   71 |     SE3 pose_lio_;  // 前端的pose
+      |         ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:22:5: warning:   when initialized here [-Wreorder]
+   22 |     Keyframe(unsigned long id, CloudPtr cloud, NavState state)
+      |     ^~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/imu_processing.hpp:18,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/laser_mapping.cc:8:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/imu_filter.h: In member function ‘double lightning::IMUFilter::processAxis(double, std::deque<double>&, int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/imu_filter.h:92:28: warning: comparison of integer expressions of different signedness: ‘std::deque<double>::size_type’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+   92 |         if (history.size() >= config_.median_window_size && sample_count_ > 100) {
+      |             ~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/imu_filter.h: In member function ‘void lightning::IMUFilter::updateBuffer(const lightning::IMU&)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/imu_filter.h:114:39: warning: comparison of integer expressions of different signedness: ‘std::deque<double>::size_type’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+  114 |         while (gyro_x_history_.size() > max_history) {
+      |                ~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/imu_filter.h: In member function ‘double lightning::IMUFilter::detectAndRemoveSpike(double, std::deque<double>&, int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/imu_filter.h:123:28: warning: comparison of integer expressions of different signedness: ‘std::deque<double>::size_type’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+  123 |         if (history.size() < config_.median_window_size) {
+      |             ~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/imu_filter.h: In member function ‘double lightning::IMUFilter::medianFilter(double, std::deque<double>&)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/imu_filter.h:152:28: warning: comparison of integer expressions of different signedness: ‘std::deque<double>::size_type’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+  152 |         if (history.size() < config_.median_window_size) {
+      |             ~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/imu_filter.h: In member function ‘double lightning::IMUFilter::movingAverage(double, std::deque<double>&)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/imu_filter.h:164:28: warning: comparison of integer expressions of different signedness: ‘std::deque<double>::size_type’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+  164 |         if (history.size() < config_.moving_avg_window) {
+      |             ~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/imu_filter.h: In member function ‘void lightning::IMUFilter::updateStatistics(const lightning::IMU&)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/imu_filter.h:200:20: warning: unused variable ‘prev_mean’ [-Wunused-variable]
+  200 |             double prev_mean[3] = {gyro_mean_[0], gyro_mean_[1], gyro_mean_[2]};
+      |                    ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/laser_mapping.cc: In member function ‘bool lightning::LaserMapping::RunSynchronized(const lightning::MeasureGroup&)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/laser_mapping.cc:218:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::size_t’ {aka ‘long unsigned int’} [-Wsign-compare]
+  218 |         for (int i = 0; i < scan_undistort_->size(); i++) {
+      |                         ~~^~~~~~~~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/laser_mapping.cc: In member function ‘void lightning::LaserMapping::ObsModel(lightning::NavState&, lightning::ESKF::CustomObservationModel&)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/laser_mapping.cc:712:26: warning: comparison of integer expressions of different signedness: ‘size_t’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+  712 |     for (size_t i = 0; i < cnt_pts; ++i) {
+      |                        ~~^~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/laser_mapping.h:14,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/laser_mapping.cc:7:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/ivox3d/ivox3d.h: In instantiation of ‘bool lightning::IVox<dim, node_type, PointType>::GetClosestPoint(const PointType&, lightning::IVox<dim, node_type, PointType>::PointVector&, int, double) [with int dim = 3; lightning::IVoxNodeType node_type = lightning::IVoxNodeType::DEFAULT; PointType = PointXYZIT; lightning::IVox<dim, node_type, PointType>::PointVector = std::vector<PointXYZIT, Eigen::aligned_allocator<PointXYZIT> >]’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/laser_mapping.cc:607:39:   required from here
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/ivox3d/ivox3d.h:165:27: warning: comparison of integer expressions of different signedness: ‘std::vector<lightning::IVoxNode<PointXYZIT, 3>::DistPoint, std::allocator<lightning::IVoxNode<PointXYZIT, 3>::DistPoint> >::size_type’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+  165 |     if (candidates.size() <= max_num) {
+      |         ~~~~~~~~~~~~~~~~~~^~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/laser_mapping.cc:6:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lightning_math.hpp: In instantiation of ‘bool lightning::math::esti_plane(Eigen::Matrix<Type, 4, 1>&, const PointVector&, const T&) [with T = float; lightning::PointVector = std::vector<PointXYZIT, Eigen::aligned_allocator<PointXYZIT> >]’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/laser_mapping.cc:611:41:   required from here
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lightning_math.hpp:311:27: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<PointXYZIT, Eigen::aligned_allocator<PointXYZIT> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  311 |         for (int j = 0; j < point.size(); j++) {
+      |                         ~~^~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/ivox3d/ivox3d.h:13,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/laser_mapping.h:14,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/laser_mapping.cc:7:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/ivox3d/ivox3d_node.hpp: In instantiation of ‘lightning::IVoxNode<PointT, dim>::IVoxNode(const PointT&, const float&) [with PointT = PointXYZIT; int dim = 3]’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/ivox3d/ivox3d.h:267:43:   required from ‘lightning::IVox<3, lightning::IVoxNodeType::DEFAULT, PointXYZIT>::AddPoints(const PointVector&)::<lambda(const auto:55&)> [with auto:55 = PointXYZIT]’
+/usr/include/c++/11/bits/stl_algo.h:3820:5:   required from ‘_Funct std::for_each(_IIter, _IIter, _Funct) [with _IIter = __gnu_cxx::__normal_iterator<const PointXYZIT*, std::vector<PointXYZIT, Eigen::aligned_allocator<PointXYZIT> > >; _Funct = lightning::IVox<3, lightning::IVoxNodeType::DEFAULT, PointXYZIT>::AddPoints(const PointVector&)::<lambda(const auto:55&)>]’
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/ivox3d/ivox3d.h:259:18:   required from ‘void lightning::IVox<dim, node_type, PointType>::AddPoints(const PointVector&) [with int dim = 3; lightning::IVoxNodeType node_type = lightning::IVoxNodeType::DEFAULT; PointType = PointXYZIT; lightning::IVox<dim, node_type, PointType>::PointVector = std::vector<PointXYZIT, Eigen::aligned_allocator<PointXYZIT> >]’
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/laser_mapping.cc:221:25:   required from here
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/ivox3d/ivox3d_node.hpp:20:28: warning: unused parameter ‘center’ [-Wunused-parameter]
+   20 |     IVoxNode(const PointT& center, const float& side_length) {}  /// same with phc
+      |              ~~~~~~~~~~~~~~^~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/ivox3d/ivox3d_node.hpp:20:49: warning: unused parameter ‘side_length’ [-Wunused-parameter]
+   20 |     IVoxNode(const PointT& center, const float& side_length) {}  /// same with phc
+      |                                    ~~~~~~~~~~~~~^~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/eskf.cc: In member function ‘void lightning::ESKF::Update(lightning::ESKF::ObsType, const double&)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/eskf.cc:228:20: warning: unused variable ‘R_inv’ [-Wunused-variable]
+  228 |             double R_inv = 1.0 / (R * dof_measurement);
+      |                    ^~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lightning_math.hpp:21,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/maps/tiled_map.h:16,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/maps/tiled_map.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h: In function ‘void lightning::debug::SigHandle(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h:27:27: warning: unused parameter ‘sig’ [-Wunused-parameter]
+   27 | inline void SigHandle(int sig) {
+      |                       ~~~~^~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/maps/tiled_map.cc: In member function ‘void lightning::TiledMap::UpdateVoxel(lightning::TiledMap::VoxelData&, bool)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/maps/tiled_map.cc:571:44: warning: comparison of integer expressions of different signedness: ‘std::vector<Eigen::Matrix<float, 3, 1> >::size_type’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+  571 |     if (!v.ndt_estimated_ && v.pts_.size() > ndt_map_options_.min_pts_in_voxel_) {
+      |                              ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/maps/tiled_map.cc:577:50: warning: comparison of integer expressions of different signedness: ‘std::vector<Eigen::Matrix<float, 3, 1> >::size_type’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+  577 |     } else if (v.ndt_estimated_ && v.pts_.size() > ndt_map_options_.min_pts_in_voxel_) {
+      |                                    ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/g2p5/g2p5.h:9,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/g2p5/g2p5.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h: In constructor ‘lightning::Keyframe::Keyframe(long unsigned int, lightning::CloudPtr, lightning::NavState)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:74:14: warning: ‘lightning::Keyframe::state_’ will be initialized after [-Wreorder]
+   74 |     NavState state_;  // 卡尔曼滤波器状态
+      |              ^~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:71:9: warning:   ‘lightning::SE3 lightning::Keyframe::pose_lio_’ [-Wreorder]
+   71 |     SE3 pose_lio_;  // 前端的pose
+      |         ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:22:5: warning:   when initialized here [-Wreorder]
+   22 |     Keyframe(unsigned long id, CloudPtr cloud, NavState state)
+      |     ^~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/g2p5/g2p5.cc: In member function ‘void lightning::g2p5::G2P5::RenderBack()’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/g2p5/g2p5.cc:128:25: warning: comparison of integer expressions of different signedness: ‘int’ and ‘long unsigned int’ [-Wsign-compare]
+  128 |             if (cur_idx == frontend_kf->GetID()) {
+      |                 ~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lightning_math.hpp:21,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/localization_result.cc:6:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h: In function ‘void lightning::debug::SigHandle(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h:27:27: warning: unused parameter ‘sig’ [-Wunused-parameter]
+   27 | inline void SigHandle(int sig) {
+      |                       ~~~~^~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/loop_closing/loop_closing.h:8,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/loop_closing/loop_closing.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h: In constructor ‘lightning::Keyframe::Keyframe(long unsigned int, lightning::CloudPtr, lightning::NavState)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:74:14: warning: ‘lightning::Keyframe::state_’ will be initialized after [-Wreorder]
+   74 |     NavState state_;  // 卡尔曼滤波器状态
+      |              ^~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:71:9: warning:   ‘lightning::SE3 lightning::Keyframe::pose_lio_’ [-Wreorder]
+   71 |     SE3 pose_lio_;  // 前端的pose
+      |         ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:22:5: warning:   when initialized here [-Wreorder]
+   22 |     Keyframe(unsigned long id, CloudPtr cloud, NavState state)
+      |     ^~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.h:8,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/loop_closing/loop_closing.h:12,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/loop_closing/loop_closing.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h: In constructor ‘lightning::miao::OptimizerConfig::OptimizerConfig(lightning::miao::AlgorithmType, lightning::miao::LinearSolverType, bool)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:44:10: warning: ‘lightning::miao::OptimizerConfig::is_dense_’ will be initialized after [-Wreorder]
+   44 |     bool is_dense_ = true;
+      |          ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:39:22: warning:   ‘lightning::miao::LinearSolverType lightning::miao::OptimizerConfig::linear_solver_type_’ [-Wreorder]
+   39 |     LinearSolverType linear_solver_type_ = LinearSolverType::LINEAR_SOLVER_SPARSE_EIGEN;
+      |                      ^~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:31:14: warning:   when initialized here [-Wreorder]
+   31 |     explicit OptimizerConfig(AlgorithmType algo_type,
+      |              ^~~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.h:9,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/loop_closing/loop_closing.h:12,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/loop_closing/loop_closing.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h: In member function ‘virtual int lightning::miao::Graph::Optimize(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h:80:30: warning: unused parameter ‘interations’ [-Wunused-parameter]
+   80 |     virtual int Optimize(int interations) { return 0; }
+      |                          ~~~~^~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/loop_closing/loop_closing.cc: In member function ‘void lightning::LoopClosing::DetectLoopCandidates()’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/loop_closing/loop_closing.cc:109:70: warning: comparison of integer expressions of different signedness: ‘long unsigned int’ and ‘int’ [-Wsign-compare]
+  109 |     if (last_loop_kf_ && (cur_kf_->GetID() - last_loop_kf_->GetID()) <= options_.loop_kf_gap_) {
+      |                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/loop_closing/loop_closing.cc:113:74: warning: comparison of integer expressions of different signedness: ‘long unsigned int’ and ‘int’ [-Wsign-compare]
+  113 |     if (last_attempt_kf_ && cur_kf_->GetID() - last_attempt_kf_->GetID() < options_.loop_retry_kf_gap_) {
+      |                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/loop_closing/loop_closing.cc: In lambda function:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/loop_closing/loop_closing.cc:182:30: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::shared_ptr<lightning::Keyframe> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  182 |             if (id < 0 || id >= all_keyframes_.size()) {
+      |                           ~~~^~~~~~~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/loop_closing/loop_closing.cc: In member function ‘void lightning::LoopClosing::PoseOptimization()’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/loop_closing/loop_closing.cc:354:57: warning: comparison of integer expressions of different signedness: ‘int’ and ‘long unsigned int’ [-Wsign-compare]
+  354 |         if (e->Level() == 0 && e->GetVertex(1)->GetId() == cur_kf_->GetID()) {
+      |                                ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/solver/block_solver.h:15,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/opti_algo/algo_select.h:11,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/loop_closing/loop_closing.cc:14:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/solver/linear_solver.h: In instantiation of ‘bool lightning::miao::LinearSolver<MatrixType>::Solve(const MatXd&, double*, double*) [with MatrixType = Eigen::Matrix<double, 6, 6, 0, 6, 6>; lightning::MatXd = Eigen::Matrix<double, -1, -1>]’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/solver/linear_solver.h:51:18:   required from here
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/solver/linear_solver.h:51:48: warning: unused parameter ‘A’ [-Wunused-parameter]
+   51 |     virtual bool Solve(const lightning::MatXd& A, double* x, double* b) { return true; }
+      |                        ~~~~~~~~~~~~~~~~~~~~~~~~^
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/solver/linear_solver.h:51:59: warning: unused parameter ‘x’ [-Wunused-parameter]
+   51 |     virtual bool Solve(const lightning::MatXd& A, double* x, double* b) { return true; }
+      |                                                   ~~~~~~~~^
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/solver/linear_solver.h:51:70: warning: unused parameter ‘b’ [-Wunused-parameter]
+   51 |     virtual bool Solve(const lightning::MatXd& A, double* x, double* b) { return true; }
+      |                                                              ~~~~~~~~^
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/global_localization.h:7,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/global_localization.cc:1:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h: In constructor ‘lightning::Keyframe::Keyframe(long unsigned int, lightning::CloudPtr, lightning::NavState)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:74:14: warning: ‘lightning::Keyframe::state_’ will be initialized after [-Wreorder]
+   74 |     NavState state_;  // 卡尔曼滤波器状态
+      |              ^~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:71:9: warning:   ‘lightning::SE3 lightning::Keyframe::pose_lio_’ [-Wreorder]
+   71 |     SE3 pose_lio_;  // 前端的pose
+      |         ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:22:5: warning:   when initialized here [-Wreorder]
+   22 |     Keyframe(unsigned long id, CloudPtr cloud, NavState state)
+      |     ^~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lightning_math.hpp:21,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/maps/tiled_map.h:16,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/lidar_loc.h:13,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/global_localization.cc:11:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h: In function ‘void lightning::debug::SigHandle(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h:27:27: warning: unused parameter ‘sig’ [-Wunused-parameter]
+   27 | inline void SigHandle(int sig) {
+      |                       ~~~~^~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lightning_math.hpp:21,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/voxel_grid_covariance_omp.h:47,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/voxel_grid_covariance_omp.cpp:1:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h: In function ‘void lightning::debug::SigHandle(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h:27:27: warning: unused parameter ‘sig’ [-Wunused-parameter]
+   27 | inline void SigHandle(int sig) {
+      |                       ~~~~^~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.h:8,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.h:16,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.h:7,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc:1:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h: In constructor ‘lightning::miao::OptimizerConfig::OptimizerConfig(lightning::miao::AlgorithmType, lightning::miao::LinearSolverType, bool)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:44:10: warning: ‘lightning::miao::OptimizerConfig::is_dense_’ will be initialized after [-Wreorder]
+   44 |     bool is_dense_ = true;
+      |          ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:39:22: warning:   ‘lightning::miao::LinearSolverType lightning::miao::OptimizerConfig::linear_solver_type_’ [-Wreorder]
+   39 |     LinearSolverType linear_solver_type_ = LinearSolverType::LINEAR_SOLVER_SPARSE_EIGEN;
+      |                      ^~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:31:14: warning:   when initialized here [-Wreorder]
+   31 |     explicit OptimizerConfig(AlgorithmType algo_type,
+      |              ^~~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.h:9,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.h:16,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.h:7,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc:1:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h: In member function ‘virtual int lightning::miao::Graph::Optimize(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h:80:30: warning: unused parameter ‘interations’ [-Wunused-parameter]
+   80 |     virtual int Optimize(int interations) { return 0; }
+      |                          ~~~~^~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lightning_math.hpp:21,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc:2:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h: In function ‘void lightning::debug::SigHandle(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h:27:27: warning: unused parameter ‘sig’ [-Wunused-parameter]
+   27 | inline void SigHandle(int sig) {
+      |                       ~~~~^~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc: In member function ‘void lightning::loc::PGO::PubResult()’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc:58:17: warning: variable ‘recent_lidar_loc_pose’ set but not used [-Wunused-but-set-variable]
+   58 |             SE3 recent_lidar_loc_pose = impl_->lidar_loc_pose_queue_.back().pose_;
+      |                 ^~~~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc:51:16: warning: unused variable ‘dt’ [-Wunused-variable]
+   51 |         double dt = result.timestamp_ - impl_->result_.timestamp_;
+      |                ^~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc:106:13: warning: variable ‘extra_pose’ set but not used [-Wunused-but-set-variable]
+  106 |         SE3 extra_pose = result.pose_;
+      |             ^~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc: In member function ‘bool lightning::loc::PGO::ProcessDR(const lightning::NavState&)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc:144:12: warning: variable ‘delta_timestamp’ set but not used [-Wunused-but-set-variable]
+  144 |     double delta_timestamp = 0;
+      |            ^~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc: In member function ‘void lightning::loc::PGO::LogWindowState()’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc:325:36: warning: comparison of unsigned expression in ‘>= 0’ is always true [-Wtype-limits]
+  325 |     int idx1 = (window.size() - 5) >= 0 ? (window.size() - 5) : -1;
+      |                ~~~~~~~~~~~~~~~~~~~~^~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc:326:36: warning: comparison of unsigned expression in ‘>= 0’ is always true [-Wtype-limits]
+  326 |     int idx2 = (window.size() - 4) >= 0 ? (window.size() - 4) : -1;
+      |                ~~~~~~~~~~~~~~~~~~~~^~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc:327:36: warning: comparison of unsigned expression in ‘>= 0’ is always true [-Wtype-limits]
+  327 |     int idx3 = (window.size() - 3) >= 0 ? (window.size() - 3) : -1;
+      |                ~~~~~~~~~~~~~~~~~~~~^~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc:328:36: warning: comparison of unsigned expression in ‘>= 0’ is always true [-Wtype-limits]
+  328 |     int idx4 = (window.size() - 2) >= 0 ? (window.size() - 2) : -1;
+      |                ~~~~~~~~~~~~~~~~~~~~^~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc:329:36: warning: comparison of unsigned expression in ‘>= 0’ is always true [-Wtype-limits]
+  329 |     int idx5 = (window.size() - 1) >= 0 ? (window.size() - 1) : -1;
+      |                ~~~~~~~~~~~~~~~~~~~~^~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc:326:9: warning: unused variable ‘idx2’ [-Wunused-variable]
+  326 |     int idx2 = (window.size() - 4) >= 0 ? (window.size() - 4) : -1;
+      |         ^~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc:327:9: warning: unused variable ‘idx3’ [-Wunused-variable]
+  327 |     int idx3 = (window.size() - 3) >= 0 ? (window.size() - 3) : -1;
+      |         ^~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc:328:9: warning: unused variable ‘idx4’ [-Wunused-variable]
+  328 |     int idx4 = (window.size() - 2) >= 0 ? (window.size() - 2) : -1;
+      |         ^~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc:329:9: warning: unused variable ‘idx5’ [-Wunused-variable]
+  329 |     int idx5 = (window.size() - 1) >= 0 ? (window.size() - 1) : -1;
+      |         ^~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc: In member function ‘bool lightning::loc::PGO::ExtrapolateLocResult(lightning::loc::LocalizationResult&)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.cc:449:26: warning: unused variable ‘time_incre’ [-Wunused-variable]
+  449 |             const double time_incre = dr_pose_queue.back().timestamp_ - output_result.timestamp_;
+      |                          ^~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lightning_math.hpp:21,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/voxel_grid_covariance_omp.h:47,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp.h:47,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp.cpp:1:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h: In function ‘void lightning::debug::SigHandle(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h:27:27: warning: unused parameter ‘sig’ [-Wunused-parameter]
+   27 | inline void SigHandle(int sig) {
+      |                       ~~~~^~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp.cpp:1:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp.h: In instantiation of ‘void pclomp::NormalDistributionsTransform<PointSource, PointTarget>::setInputTarget(const PointCloudTargetConstPtr&) [with PointSource = pcl::PointXYZ; PointTarget = pcl::PointXYZ; pclomp::NormalDistributionsTransform<PointSource, PointTarget>::PointCloudTargetConstPtr = std::shared_ptr<const pcl::PointCloud<pcl::PointXYZ> >]’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp.cpp:4:24:   required from here
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp.h:105:62: warning: unused parameter ‘cloud’ [-Wunused-parameter]
+  105 |   inline void setInputTarget(const PointCloudTargetConstPtr &cloud) {
+      |                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp.cpp:2:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp_impl.hpp: In instantiation of ‘double pclomp::NormalDistributionsTransform<PointSource, PointTarget>::computeDerivatives(Eigen::Matrix<double, 6, 1, 0, 6, 1>&, Eigen::Matrix<double, 6, 6, 0, 6, 6>&, pclomp::NormalDistributionsTransform<PointSource, PointTarget>::PointCloudSource&, Eigen::Matrix<double, 6, 1, 0, 6, 1>&, bool) [with PointSource = pcl::PointXYZ; PointTarget = pcl::PointXYZ; pclomp::NormalDistributionsTransform<PointSource, PointTarget>::PointCloudSource = pcl::PointCloud<pcl::PointXYZ>]’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp.cpp:4:24:   required from here
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp_impl.hpp:281:25: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<pcl::PointXYZ, Eigen::aligned_allocator<pcl::PointXYZ> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  281 |   for (int idx = 0; idx < input_->points.size(); idx++) {
+      |                     ~~~~^~~~~~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp_impl.hpp:303:11: warning: unused variable ‘distances’ [-Wunused-variable]
+  303 |     auto &distances    = distancess[thread_n];
+      |           ^~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp.cpp:1:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp.h: In instantiation of ‘void pclomp::NormalDistributionsTransform<PointSource, PointTarget>::setInputTarget(const PointCloudTargetConstPtr&) [with PointSource = pcl::PointXYZI; PointTarget = pcl::PointXYZI; pclomp::NormalDistributionsTransform<PointSource, PointTarget>::PointCloudTargetConstPtr = std::shared_ptr<const pcl::PointCloud<pcl::PointXYZI> >]’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp.cpp:5:24:   required from here
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp.h:105:62: warning: unused parameter ‘cloud’ [-Wunused-parameter]
+  105 |   inline void setInputTarget(const PointCloudTargetConstPtr &cloud) {
+      |                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp.cpp:2:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp_impl.hpp: In instantiation of ‘double pclomp::NormalDistributionsTransform<PointSource, PointTarget>::computeDerivatives(Eigen::Matrix<double, 6, 1, 0, 6, 1>&, Eigen::Matrix<double, 6, 6, 0, 6, 6>&, pclomp::NormalDistributionsTransform<PointSource, PointTarget>::PointCloudSource&, Eigen::Matrix<double, 6, 1, 0, 6, 1>&, bool) [with PointSource = pcl::PointXYZI; PointTarget = pcl::PointXYZI; pclomp::NormalDistributionsTransform<PointSource, PointTarget>::PointCloudSource = pcl::PointCloud<pcl::PointXYZI>]’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp.cpp:5:24:   required from here
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp_impl.hpp:281:25: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<pcl::PointXYZI, Eigen::aligned_allocator<pcl::PointXYZI> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  281 |   for (int idx = 0; idx < input_->points.size(); idx++) {
+      |                     ~~~~^~~~~~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp_impl.hpp:303:11: warning: unused variable ‘distances’ [-Wunused-variable]
+  303 |     auto &distances    = distancess[thread_n];
+      |           ^~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lightning_math.hpp:21,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pose_extrapolator.cc:2:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h: In function ‘void lightning::debug::SigHandle(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h:27:27: warning: unused parameter ‘sig’ [-Wunused-parameter]
+   27 | inline void SigHandle(int sig) {
+      |                       ~~~~^~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lightning_math.hpp:21,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/maps/tiled_map.h:16,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/lidar_loc.h:13,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/localization.cpp:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h: In function ‘void lightning::debug::SigHandle(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h:27:27: warning: unused parameter ‘sig’ [-Wunused-parameter]
+   27 | inline void SigHandle(int sig) {
+      |                       ~~~~^~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/localization.h:12,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/localization.cpp:6:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h: In constructor ‘lightning::Keyframe::Keyframe(long unsigned int, lightning::CloudPtr, lightning::NavState)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:74:14: warning: ‘lightning::Keyframe::state_’ will be initialized after [-Wreorder]
+   74 |     NavState state_;  // 卡尔曼滤波器状态
+      |              ^~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:71:9: warning:   ‘lightning::SE3 lightning::Keyframe::pose_lio_’ [-Wreorder]
+   71 |     SE3 pose_lio_;  // 前端的pose
+      |         ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:22:5: warning:   when initialized here [-Wreorder]
+   22 |     Keyframe(unsigned long id, CloudPtr cloud, NavState state)
+      |     ^~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.h:8,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.h:16,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.h:7,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/localization.cpp:9:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h: In constructor ‘lightning::miao::OptimizerConfig::OptimizerConfig(lightning::miao::AlgorithmType, lightning::miao::LinearSolverType, bool)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:44:10: warning: ‘lightning::miao::OptimizerConfig::is_dense_’ will be initialized after [-Wreorder]
+   44 |     bool is_dense_ = true;
+      |          ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:39:22: warning:   ‘lightning::miao::LinearSolverType lightning::miao::OptimizerConfig::linear_solver_type_’ [-Wreorder]
+   39 |     LinearSolverType linear_solver_type_ = LinearSolverType::LINEAR_SOLVER_SPARSE_EIGEN;
+      |                      ^~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:31:14: warning:   when initialized here [-Wreorder]
+   31 |     explicit OptimizerConfig(AlgorithmType algo_type,
+      |              ^~~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.h:9,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.h:16,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo.h:7,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/localization.cpp:9:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h: In member function ‘virtual int lightning::miao::Graph::Optimize(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h:80:30: warning: unused parameter ‘interations’ [-Wunused-parameter]
+   80 |     virtual int Optimize(int interations) { return 0; }
+      |                          ~~~~^~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lightning_math.hpp:21,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/voxel_grid_covariance_omp.h:47,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp.h:47,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp_impl.hpp:1,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/lidar_loc.cc:10:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h: In function ‘void lightning::debug::SigHandle(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h:27:27: warning: unused parameter ‘sig’ [-Wunused-parameter]
+   27 | inline void SigHandle(int sig) {
+      |                       ~~~~^~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/ui/pangolin_window.h:8,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/lidar_loc.cc:17:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h: In constructor ‘lightning::Keyframe::Keyframe(long unsigned int, lightning::CloudPtr, lightning::NavState)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:74:14: warning: ‘lightning::Keyframe::state_’ will be initialized after [-Wreorder]
+   74 |     NavState state_;  // 卡尔曼滤波器状态
+      |              ^~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:71:9: warning:   ‘lightning::SE3 lightning::Keyframe::pose_lio_’ [-Wreorder]
+   71 |     SE3 pose_lio_;  // 前端的pose
+      |         ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:22:5: warning:   when initialized here [-Wreorder]
+   22 |     Keyframe(unsigned long id, CloudPtr cloud, NavState state)
+      |     ^~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/lidar_loc.cc: In member function ‘bool lightning::loc::LidarLoc::CheckStatic(double)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/lidar_loc.cc:907:35: warning: unused parameter ‘timestamp’ [-Wunused-parameter]
+  907 | bool LidarLoc::CheckStatic(double timestamp) {
+      |                            ~~~~~~~^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/lidar_loc.cc: In member function ‘void lightning::loc::LidarLoc::UpdateState(const CloudPtr&)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/lidar_loc.cc:923:44: warning: unused parameter ‘input’ [-Wunused-parameter]
+  923 | void LidarLoc::UpdateState(const CloudPtr& input) { last_timestamp_ = current_timestamp_; }
+      |                            ~~~~~~~~~~~~~~~~^~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp_impl.hpp:1,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/lidar_loc.cc:10:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp.h: In instantiation of ‘void pclomp::NormalDistributionsTransform<PointSource, PointTarget>::setInputTarget(const PointCloudTargetConstPtr&) [with PointSource = PointXYZIT; PointTarget = PointXYZIT; pclomp::NormalDistributionsTransform<PointSource, PointTarget>::PointCloudTargetConstPtr = std::shared_ptr<const pcl::PointCloud<PointXYZIT> >]’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp.h:105:15:   required from here
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp.h:105:62: warning: unused parameter ‘cloud’ [-Wunused-parameter]
+  105 |   inline void setInputTarget(const PointCloudTargetConstPtr &cloud) {
+      |                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/lidar_loc.cc:10:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp_impl.hpp: In instantiation of ‘double pclomp::NormalDistributionsTransform<PointSource, PointTarget>::computeDerivatives(Eigen::Matrix<double, 6, 1>&, Eigen::Matrix<double, 6, 6>&, pclomp::NormalDistributionsTransform<PointSource, PointTarget>::PointCloudSource&, Eigen::Matrix<double, 6, 1>&, bool) [with PointSource = PointXYZIT; PointTarget = PointXYZIT; pclomp::NormalDistributionsTransform<PointSource, PointTarget>::PointCloudSource = pcl::PointCloud<PointXYZIT>]’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp_impl.hpp:148:11:   required from ‘void pclomp::NormalDistributionsTransform<PointSource, PointTarget>::computeTransformation(pclomp::NormalDistributionsTransform<PointSource, PointTarget>::PointCloudSource&, const Matrix4f&) [with PointSource = PointXYZIT; PointTarget = PointXYZIT; pclomp::NormalDistributionsTransform<PointSource, PointTarget>::PointCloudSource = pcl::PointCloud<PointXYZIT>; Eigen::Matrix4f = Eigen::Matrix<float, 4, 4>]’
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp_impl.hpp:110:6:   required from here
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp_impl.hpp:281:25: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<PointXYZIT, Eigen::aligned_allocator<PointXYZIT> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  281 |   for (int idx = 0; idx < input_->points.size(); idx++) {
+      |                     ~~~~^~~~~~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/lidar_loc/pclomp/ndt_omp_impl.hpp:303:11: warning: unused variable ‘distances’ [-Wunused-variable]
+  303 |     auto &distances    = distancess[thread_n];
+      |           ^~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.h:8,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.h:16,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.cc:1:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h: In constructor ‘lightning::miao::OptimizerConfig::OptimizerConfig(lightning::miao::AlgorithmType, lightning::miao::LinearSolverType, bool)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:44:10: warning: ‘lightning::miao::OptimizerConfig::is_dense_’ will be initialized after [-Wreorder]
+   44 |     bool is_dense_ = true;
+      |          ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:39:22: warning:   ‘lightning::miao::LinearSolverType lightning::miao::OptimizerConfig::linear_solver_type_’ [-Wreorder]
+   39 |     LinearSolverType linear_solver_type_ = LinearSolverType::LINEAR_SOLVER_SPARSE_EIGEN;
+      |                      ^~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:31:14: warning:   when initialized here [-Wreorder]
+   31 |     explicit OptimizerConfig(AlgorithmType algo_type,
+      |              ^~~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.h:9,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.h:16,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.cc:1:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h: In member function ‘virtual int lightning::miao::Graph::Optimize(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h:80:30: warning: unused parameter ‘interations’ [-Wunused-parameter]
+   80 |     virtual int Optimize(int interations) { return 0; }
+      |                          ~~~~^~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lightning_math.hpp:21,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.cc:2:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h: In function ‘void lightning::debug::SigHandle(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h:27:27: warning: unused parameter ‘sig’ [-Wunused-parameter]
+   27 | inline void SigHandle(int sig) {
+      |                       ~~~~^~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.cc: In member function ‘void lightning::loc::PGOImpl::AddLidarOdomFactors()’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.cc:375:15: warning: variable ‘lo_obs_weight’ set but not used [-Wunused-but-set-variable]
+  375 |         Vec6d lo_obs_weight = lo_noise;
+      |               ^~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.cc: In member function ‘void lightning::loc::PGOImpl::RemoveOutliers()’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.cc:500:10: warning: variable ‘remove_outlier’ set but not used [-Wunused-but-set-variable]
+  500 |     auto remove_outlier = [&cnt_outliers, this](miao::Edge* e) {
+      |          ^~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.cc: In member function ‘void lightning::loc::PGOImpl::CollectOptimizationStatistics()’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.cc:561:18: warning: unused variable ‘loc_err’ [-Wunused-variable]
+  561 |     const double loc_err = std::sqrt(result_.lidar_loc_error_vert_ * result_.lidar_loc_error_vert_ +
+      |                  ^~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.cc:564:18: warning: unused variable ‘lo_err’ [-Wunused-variable]
+  564 |     const double lo_err = std::sqrt(result_.lidar_odom_error_vert_ * result_.lidar_odom_error_vert_ +
+      |                  ^~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.cc: In member function ‘void lightning::loc::PGOImpl::UpdateFinalResultByWindow()’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.cc:643:10: warning: unused variable ‘following_gps’ [-Wunused-variable]
+  643 |     bool following_gps = false;
+      |          ^~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.cc:644:10: warning: unused variable ‘following_lidar_loc’ [-Wunused-variable]
+  644 |     bool following_lidar_loc = false;
+      |          ^~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.cc:645:10: warning: unused variable ‘following_lidar_odom’ [-Wunused-variable]
+  645 |     bool following_lidar_odom = lf->lidar_odom_valid_;
+      |          ^~~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.cc:646:10: warning: unused variable ‘following_dr’ [-Wunused-variable]
+  646 |     bool following_dr = lf->dr_valid_;
+      |          ^~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.cc: In member function ‘void lightning::loc::PGOImpl::Marginalize(const PGOFramePtr&, const PGOFramePtr&)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.cc:847:46: warning: unused parameter ‘frame_to_remove’ [-Wunused-parameter]
+  847 | void PGOImpl::Marginalize(const PGOFramePtr& frame_to_remove, const PGOFramePtr& frame_to_keep) {
+      |                           ~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/solver/block_solver.h:15,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/opti_algo/algo_select.h:11,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/localization/pose_graph/pgo_impl.cc:3:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/solver/linear_solver.h: In instantiation of ‘bool lightning::miao::LinearSolver<MatrixType>::Solve(const MatXd&, double*, double*) [with MatrixType = Eigen::Matrix<double, 6, 6, 0, 6, 6>; lightning::MatXd = Eigen::Matrix<double, -1, -1>]’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/solver/linear_solver.h:51:18:   required from here
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/solver/linear_solver.h:51:48: warning: unused parameter ‘A’ [-Wunused-parameter]
+   51 |     virtual bool Solve(const lightning::MatXd& A, double* x, double* b) { return true; }
+      |                        ~~~~~~~~~~~~~~~~~~~~~~~~^
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/solver/linear_solver.h:51:59: warning: unused parameter ‘x’ [-Wunused-parameter]
+   51 |     virtual bool Solve(const lightning::MatXd& A, double* x, double* b) { return true; }
+      |                                                   ~~~~~~~~^
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/solver/linear_solver.h:51:70: warning: unused parameter ‘b’ [-Wunused-parameter]
+   51 |     virtual bool Solve(const lightning::MatXd& A, double* x, double* b) { return true; }
+      |                                                              ~~~~~~~~^
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/ui/ui_trajectory.cc: In member function ‘void lightning::ui::UiTrajectory::AddPt(const SE3&)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/ui/ui_trajectory.cc:10:21: warning: comparison of integer expressions of different signedness: ‘std::vector<Eigen::Matrix<float, 3, 1> >::size_type’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+   10 |     if (pos_.size() > max_size_) {
+      |         ~~~~~~~~~~~~^~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/ui/pangolin_window_impl.h:14,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/ui/pangolin_window.cc:1:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h: In constructor ‘lightning::Keyframe::Keyframe(long unsigned int, lightning::CloudPtr, lightning::NavState)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:74:14: warning: ‘lightning::Keyframe::state_’ will be initialized after [-Wreorder]
+   74 |     NavState state_;  // 卡尔曼滤波器状态
+      |              ^~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:71:9: warning:   ‘lightning::SE3 lightning::Keyframe::pose_lio_’ [-Wreorder]
+   71 |     SE3 pose_lio_;  // 前端的pose
+      |         ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:22:5: warning:   when initialized here [-Wreorder]
+   22 |     Keyframe(unsigned long id, CloudPtr cloud, NavState state)
+      |     ^~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/ui/ui_cloud.cc:2:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h: In function ‘void lightning::debug::SigHandle(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h:27:27: warning: unused parameter ‘sig’ [-Wunused-parameter]
+   27 | inline void SigHandle(int sig) {
+      |                       ~~~~^~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/ui/pangolin_window_impl.cc:6:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h: In function ‘void lightning::debug::SigHandle(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h:27:27: warning: unused parameter ‘sig’ [-Wunused-parameter]
+   27 | inline void SigHandle(int sig) {
+      |                       ~~~~^~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/ui/pangolin_window_impl.h:14,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/ui/pangolin_window_impl.cc:9:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h: In constructor ‘lightning::Keyframe::Keyframe(long unsigned int, lightning::CloudPtr, lightning::NavState)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:74:14: warning: ‘lightning::Keyframe::state_’ will be initialized after [-Wreorder]
+   74 |     NavState state_;  // 卡尔曼滤波器状态
+      |              ^~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:71:9: warning:   ‘lightning::SE3 lightning::Keyframe::pose_lio_’ [-Wreorder]
+   71 |     SE3 pose_lio_;  // 前端的pose
+      |         ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:22:5: warning:   when initialized here [-Wreorder]
+   22 |     Keyframe(unsigned long id, CloudPtr cloud, NavState state)
+      |     ^~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/ui/pangolin_window_impl.cc: In member function ‘void lightning::ui::PangolinWindowImpl::Reset(const std::vector<std::shared_ptr<lightning::Keyframe> >&)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/ui/pangolin_window_impl.cc:55:38: warning: comparison of integer expressions of different signedness: ‘std::vector<std::shared_ptr<lightning::Keyframe> >::size_type’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+   55 |     std::size_t i = keyframes.size() > max_size_of_current_scan_ ? keyframes.size() - max_size_of_current_scan_ : 0;
+      |                     ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/ui/pangolin_window_impl.cc: In member function ‘bool lightning::ui::PangolinWindowImpl::UpdateCurrentScan()’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/ui/pangolin_window_impl.cc:161:26: warning: comparison of integer expressions of different signedness: ‘std::deque<std::shared_ptr<lightning::ui::UiCloud> >::size_type’ {aka ‘long unsigned int’} and ‘int’ [-Wsign-compare]
+  161 |     while (scans_.size() >= max_size_of_current_scan_) {
+      |            ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/ui/pangolin_window_impl.cc: In member function ‘bool lightning::ui::PangolinWindowImpl::UpdateState()’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/ui/pangolin_window_impl.cc:174:11: warning: variable ‘pos’ set but not used [-Wunused-but-set-variable]
+  174 |     Vec3d pos = pose_.translation().eval();
+      |           ^~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/ui/pangolin_window_impl.cc:176:12: warning: unused variable ‘roll’ [-Wunused-variable]
+  176 |     double roll = pose_.angleX();
+      |            ^~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/ui/pangolin_window_impl.cc:177:12: warning: unused variable ‘pitch’ [-Wunused-variable]
+  177 |     double pitch = pose_.angleY();
+      |            ^~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/ui/pangolin_window_impl.cc:178:12: warning: unused variable ‘yaw’ [-Wunused-variable]
+  178 |     double yaw = pose_.angleZ();
+      |            ^~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/ui/pangolin_window_impl.cc: In member function ‘void lightning::ui::PangolinWindowImpl::DrawAll()’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/ui/pangolin_window_impl.cc:257:31: warning: comparison of integer expressions of different signedness: ‘int’ and ‘std::vector<std::shared_ptr<lightning::Keyframe> >::size_type’ {aka ‘long unsigned int’} [-Wsign-compare]
+  257 |             for (int i = 0; i < all_keyframes_.size() - 1; ++i) {
+      |                             ~~^~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lightning_math.hpp:21,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/wrapper/bag_io.h:25,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/wrapper/bag_io.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h: In function ‘void lightning::debug::SigHandle(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h:27:27: warning: unused parameter ‘sig’ [-Wunused-parameter]
+   27 | inline void SigHandle(int sig) {
+      |                       ~~~~^~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/wrapper/bag_io.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/wrapper/bag_io.h: In constructor ‘lightning::RosbagIO::RosbagIO(std::string, lightning::DatasetType)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/wrapper/bag_io.h:38:57: warning: unused parameter ‘dataset_type’ [-Wunused-parameter]
+   38 |     explicit RosbagIO(std::string bag_file, DatasetType dataset_type = DatasetType::NCLT)
+      |                                             ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/system/loc_system.h:20,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/system/loc_system.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h: In constructor ‘lightning::Keyframe::Keyframe(long unsigned int, lightning::CloudPtr, lightning::NavState)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:74:14: warning: ‘lightning::Keyframe::state_’ will be initialized after [-Wreorder]
+   74 |     NavState state_;  // 卡尔曼滤波器状态
+      |              ^~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:71:9: warning:   ‘lightning::SE3 lightning::Keyframe::pose_lio_’ [-Wreorder]
+   71 |     SE3 pose_lio_;  // 前端的pose
+      |         ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:22:5: warning:   when initialized here [-Wreorder]
+   22 |     Keyframe(unsigned long id, CloudPtr cloud, NavState state)
+      |     ^~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/system/slam.h:20,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/system/slam.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h: In constructor ‘lightning::Keyframe::Keyframe(long unsigned int, lightning::CloudPtr, lightning::NavState)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:74:14: warning: ‘lightning::Keyframe::state_’ will be initialized after [-Wreorder]
+   74 |     NavState state_;  // 卡尔曼滤波器状态
+      |              ^~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:71:9: warning:   ‘lightning::SE3 lightning::Keyframe::pose_lio_’ [-Wreorder]
+   71 |     SE3 pose_lio_;  // 前端的pose
+      |         ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:22:5: warning:   when initialized here [-Wreorder]
+   22 |     Keyframe(unsigned long id, CloudPtr cloud, NavState state)
+      |     ^~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lio/laser_mapping.h:13,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/system/slam.cc:7:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h: In function ‘void lightning::debug::SigHandle(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h:27:27: warning: unused parameter ‘sig’ [-Wunused-parameter]
+   27 | inline void SigHandle(int sig) {
+      |                       ~~~~^~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.h:8,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/loop_closing/loop_closing.h:12,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/system/slam.cc:8:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h: In constructor ‘lightning::miao::OptimizerConfig::OptimizerConfig(lightning::miao::AlgorithmType, lightning::miao::LinearSolverType, bool)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:44:10: warning: ‘lightning::miao::OptimizerConfig::is_dense_’ will be initialized after [-Wreorder]
+   44 |     bool is_dense_ = true;
+      |          ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:39:22: warning:   ‘lightning::miao::LinearSolverType lightning::miao::OptimizerConfig::linear_solver_type_’ [-Wreorder]
+   39 |     LinearSolverType linear_solver_type_ = LinearSolverType::LINEAR_SOLVER_SPARSE_EIGEN;
+      |                      ^~~~~~~~~~~~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/common/config.h:31:14: warning:   when initialized here [-Wreorder]
+   31 |     explicit OptimizerConfig(AlgorithmType algo_type,
+      |              ^~~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/optimizer.h:9,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/loop_closing/loop_closing.h:12,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/system/slam.cc:8:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h: In member function ‘virtual int lightning::miao::Graph::Optimize(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/miao/core/graph/graph.h:80:30: warning: unused parameter ‘interations’ [-Wunused-parameter]
+   80 |     virtual int Optimize(int interations) { return 0; }
+      |                          ~~~~^~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/system/slam.h:20,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/app/run_slam_online.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h: In constructor ‘lightning::Keyframe::Keyframe(long unsigned int, lightning::CloudPtr, lightning::NavState)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:74:14: warning: ‘lightning::Keyframe::state_’ will be initialized after [-Wreorder]
+   74 |     NavState state_;  // 卡尔曼滤波器状态
+      |              ^~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:71:9: warning:   ‘lightning::SE3 lightning::Keyframe::pose_lio_’ [-Wreorder]
+   71 |     SE3 pose_lio_;  // 前端的pose
+      |         ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:22:5: warning:   when initialized here [-Wreorder]
+   22 |     Keyframe(unsigned long id, CloudPtr cloud, NavState state)
+      |     ^~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/system/loc_system.h:20,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/app/run_loc_online.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h: In constructor ‘lightning::Keyframe::Keyframe(long unsigned int, lightning::CloudPtr, lightning::NavState)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:74:14: warning: ‘lightning::Keyframe::state_’ will be initialized after [-Wreorder]
+   74 |     NavState state_;  // 卡尔曼滤波器状态
+      |              ^~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:71:9: warning:   ‘lightning::SE3 lightning::Keyframe::pose_lio_’ [-Wreorder]
+   71 |     SE3 pose_lio_;  // 前端的pose
+      |         ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:22:5: warning:   when initialized here [-Wreorder]
+   22 |     Keyframe(unsigned long id, CloudPtr cloud, NavState state)
+      |     ^~~~~~~~
+/usr/bin/ld: warning: libtbb.so.2, needed by /usr/lib/x86_64-linux-gnu/libopencv_core.so.4.5.4d, may conflict with libtbb.so.12
+/usr/bin/ld: warning: libtbb.so.2, needed by /usr/lib/x86_64-linux-gnu/libopencv_core.so.4.5.4d, may conflict with libtbb.so.12
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/system/loc_system.h:20,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/app/run_loc_offline.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h: In constructor ‘lightning::Keyframe::Keyframe(long unsigned int, lightning::CloudPtr, lightning::NavState)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:74:14: warning: ‘lightning::Keyframe::state_’ will be initialized after [-Wreorder]
+   74 |     NavState state_;  // 卡尔曼滤波器状态
+      |              ^~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:71:9: warning:   ‘lightning::SE3 lightning::Keyframe::pose_lio_’ [-Wreorder]
+   71 |     SE3 pose_lio_;  // 前端的pose
+      |         ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:22:5: warning:   when initialized here [-Wreorder]
+   22 |     Keyframe(unsigned long id, CloudPtr cloud, NavState state)
+      |     ^~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lightning_math.hpp:21,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/wrapper/bag_io.h:25,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/app/run_loc_offline.cc:7:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h: In function ‘void lightning::debug::SigHandle(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h:27:27: warning: unused parameter ‘sig’ [-Wunused-parameter]
+   27 | inline void SigHandle(int sig) {
+      |                       ~~~~^~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/app/run_loc_offline.cc:7:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/wrapper/bag_io.h: In constructor ‘lightning::RosbagIO::RosbagIO(std::string, lightning::DatasetType)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/wrapper/bag_io.h:38:57: warning: unused parameter ‘dataset_type’ [-Wunused-parameter]
+   38 |     explicit RosbagIO(std::string bag_file, DatasetType dataset_type = DatasetType::NCLT)
+      |                                             ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/system/slam.h:20,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/app/run_slam_offline.cc:5:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h: In constructor ‘lightning::Keyframe::Keyframe(long unsigned int, lightning::CloudPtr, lightning::NavState)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:74:14: warning: ‘lightning::Keyframe::state_’ will be initialized after [-Wreorder]
+   74 |     NavState state_;  // 卡尔曼滤波器状态
+      |              ^~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:71:9: warning:   ‘lightning::SE3 lightning::Keyframe::pose_lio_’ [-Wreorder]
+   71 |     SE3 pose_lio_;  // 前端的pose
+      |         ^~~~~~~~~
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/keyframe.h:22:5: warning:   when initialized here [-Wreorder]
+   22 |     Keyframe(unsigned long id, CloudPtr cloud, NavState state)
+      |     ^~~~~~~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/core/lightning_math.hpp:21,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/wrapper/bag_io.h:25,
+                 from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/app/run_slam_offline.cc:6:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h: In function ‘void lightning::debug::SigHandle(int)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/common/options.h:27:27: warning: unused parameter ‘sig’ [-Wunused-parameter]
+   27 | inline void SigHandle(int sig) {
+      |                       ~~~~^~~
+In file included from /root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/app/run_slam_offline.cc:6:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/wrapper/bag_io.h: In constructor ‘lightning::RosbagIO::RosbagIO(std::string, lightning::DatasetType)’:
+/root/work/deep_s10_bounty/repos/lightning-lm-deep-robotics/src/wrapper/bag_io.h:38:57: warning: unused parameter ‘dataset_type’ [-Wunused-parameter]
+   38 |     explicit RosbagIO(std::string bag_file, DatasetType dataset_type = DatasetType::NCLT)
+      |                                             ~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/usr/bin/ld: warning: libtbb.so.2, needed by /usr/lib/x86_64-linux-gnu/libopencv_core.so.4.5.4d, may conflict with libtbb.so.12
+/usr/bin/ld: warning: libtbb.so.2, needed by /usr/lib/x86_64-linux-gnu/libopencv_core.so.4.5.4d, may conflict with libtbb.so.12
+---
+Finished <<< lightning [3min 22s]
+
+Summary: 1 package finished [3min 22s]
+  1 package had stderr output: lightning

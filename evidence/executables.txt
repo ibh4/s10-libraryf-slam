@@ -1,0 +1,6 @@
+lightning publish_map
+lightning run_loc_offline
+lightning run_loc_online
+lightning run_rviz
+lightning run_slam_offline
+lightning run_slam_online

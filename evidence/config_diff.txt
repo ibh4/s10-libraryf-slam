@@ -1,0 +1,11 @@
+--- config/m20_pro.yaml	2026-12-05 23:15:29.518091764 +0800
++++ /root/work/deep_s10_bounty/evidence/03_slam/20261205_233800/m20_pro_headless.yaml	2026-12-05 23:41:38.179434894 +0800
+@@ -52,7 +52,7 @@
+   grid_map_resolution: 0.2
+ system:
+   with_loop_closing: true
+-  with_ui: true
++  with_ui: false
+   with_2dui: false
+   with_g2p5: false
+   step_on_kf: false

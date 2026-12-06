@@ -1,0 +1,2 @@
+MISSING_BAG=/root/work/deep_s10_bounty/data/m20_lidar_data/libraryf/libraryf_0.db3
+请将官方 M20 LibraryF 的 libraryf_0.db3 放到该绝对路径（或设置 BAG 环境变量）。
